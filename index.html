@@ -6,6 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>匿名ランキング</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* タップして選択された要素を分かりやすく光らせるスタイル */
+        .selected {
+            background-color: #ffc107 !important; /* 黄色くハイライト */
+            border: 2px solid #dc3545 !important;
+            transform: scale(1.02);
+        }
+    </style>
 </head>
 
 <body>
@@ -47,9 +55,9 @@
 <div id="voteSetupScreen" class="screen hidden">
     <h2>投票順設定</h2>
 
-    <p class="sub">ドラッグして順番を変更</p>
+    <p class="sub">1人目をタップし、次に2人目をタップすると順番が入れ替わります</p>
 
-    <ul id="sortableList"></ul>
+    <ul id="sortableList" style="user-select: none;"></ul>
 
     <button id="toVoteBtn">投票へ進む</button>
     <button class="backBtn">戻る</button>
@@ -59,11 +67,11 @@
 
     <h2 id="voteTitle"></h2>
 
-    <p class="sub">ドラッグして順位を決めてください</p>
+    <p class="sub">名前をタップし、次に順位の枠をタップして決めてください</p>
 
     <div id="rankBoxes"></div>
 
-    <ul id="voteList"></ul>
+    <ul id="voteList" style="user-select: none;"></ul>
 
     <p class="notice">
         自分の順位は客観的に決めてください。
