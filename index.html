@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>匿名ランキング</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="homeScreen" class="screen">
+    <h1>匿名ランキング</h1>
+
+    <p class="sub">匿名でランキングを作成・投票できます</p>
+
+    <button id="createBtn">ランキングを作成</button>
+    <button id="historyBtn">履歴を見る</button>
+    <button id="adminBtn" style="background-color: #6c757d;">設定（管理者）</button>
+
+    <p class="version">Version 1.0</p>
+</div>
+
+<div id="createScreen" class="screen hidden">
+    <h2>ランキング作成</h2>
+
+    <input id="themeInput" type="text" placeholder="例：仕事ができるランキング">
+
+    <button id="toParticipantBtn">次へ</button>
+    <button class="backBtn">戻る</button>
+</div>
+
+<div id="participantScreen" class="screen hidden">
+    <h2 id="themeTitle">参加者入力</h2>
+
+    <input id="nameInput" type="text" placeholder="名前を入力">
+
+    <button id="addBtn">追加</button>
+
+    <div id="participantList"></div>
+
+    <button id="toVoteSetupBtn">次へ</button>
+    <button class="backBtn">戻る</button>
+</div>
+
+<div id="voteSetupScreen" class="screen hidden">
+    <h2>投票順設定</h2>
+
+    <p class="sub">ドラッグして順番を変更</p>
+
+    <ul id="sortableList"></ul>
+
+    <button id="toVoteBtn">投票へ進む</button>
+    <button class="backBtn">戻る</button>
+</div>
+
+<div id="voteScreen" class="screen hidden">
+
+    <h2 id="voteTitle"></h2>
+
+    <p class="sub">ドラッグして順位を決めてください</p>
+
+    <div id="rankBoxes"></div>
+
+    <ul id="voteList"></ul>
+
+    <p class="notice">
+        自分の順位は客観的に決めてください。
+    </p>
+
+    <button id="submitVoteBtn">投票する</button>
+    <button class="backBtn">戻る</button>
+
+</div>
+
+<div id="resultScreen" class="screen hidden">
+    <h2>最終ランキング</h2>
+
+    <div id="resultList"></div>
+
+    <button class="backBtn">戻る</button>
+</div>
+
+<div id="historyScreen" class="screen hidden">
+    <h2>履歴</h2>
+
+    <div id="historyList"></div>
+
+    <button id="clearHistoryBtn" style="background-color: #dc3545; margin-bottom: 10px;">すべての履歴を削除</button>
+    
+    <button class="backBtn">戻る</button>
+</div>
+
+<div id="adminScreen" class="screen hidden">
+    <h2>管理者モード</h2>
+    
+    <div id="adminAuthArea">
+        <p class="sub">パスワードを入力してください</p>
+        <input id="adminPasswordInput" type="password" placeholder="パスワード">
+        <button id="adminLoginBtn">認証</button>
+    </div>
+
+    <div id="adminContentArea" class="hidden">
+        <p class="sub">投票されたすべての内訳を確認できます</p>
+        <div id="adminDetailsList"></div>
+    </div>
+
+    <button class="backBtn">戻る</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

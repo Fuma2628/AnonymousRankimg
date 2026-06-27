@@ -1,0 +1,206 @@
+body {
+    font-family: "Arial", sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #e9f2ff, #f7f7ff);
+    color: #333;
+}
+
+/* 画面 */
+.screen {
+    display: block;
+    padding: 20px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* タイトル */
+h1 {
+    text-align: center;
+    font-size: 28px;
+    margin-top: 30px;
+    color: #2c3e50;
+    letter-spacing: 2px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 22px;
+    color: #2c3e50;
+}
+
+/* サブテキスト */
+.sub {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+}
+
+/* バージョン */
+.version {
+    text-align: center;
+    font-size: 12px;
+    color: #aaa;
+    margin-top: 30px;
+}
+
+/* =====================
+   ボタン（スマホ用強化）
+===================== */
+button {
+    display: block;
+    width: 85%;
+    max-width: 320px;
+    margin: 10px auto;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #4a90e2, #357abd);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: 0.2s;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* 戻るボタンだけ少し控えめ */
+.backBtn {
+    background: #888;
+}
+
+/* =====================
+   入力
+===================== */
+input {
+    display: block;
+    width: 85%;
+    max-width: 320px;
+    margin: 10px auto;
+    padding: 14px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+input:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 5px rgba(74,144,226,0.4);
+}
+
+/* =====================
+   参加者カード
+===================== */
+.participant {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 12px 15px;
+    margin: 8px auto;
+    width: 85%;
+    max-width: 320px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+/* 削除ボタン */
+.participant button {
+    width: auto;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    background: #ff5c5c;
+}
+
+/* =====================
+   投票リスト（横スクロール感）
+===================== */
+#voteList {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+}
+
+#voteList li {
+    background: white;
+    padding: 10px 14px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    list-style: none;
+    font-size: 14px;
+}
+
+/* =====================
+   ランクボックス
+===================== */
+#rankBoxes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.rankBox {
+    width: 75px;
+    height: 75px;
+    background: linear-gradient(135deg, #ffffff, #e8e8e8);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* =====================
+   履歴・結果カード
+===================== */
+#historyList div,
+#resultList div {
+    background: white;
+    margin: 10px auto;
+    padding: 15px;
+    width: 90%;
+    max-width: 340px;
+    border-radius: 14px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* =====================
+   管理者画面
+===================== */
+#adminScreen {
+    text-align: center;
+}
+
+#adminDetailsList div {
+    background: white;
+    margin: 10px auto;
+    padding: 15px;
+    width: 90%;
+    max-width: 340px;
+    border-radius: 14px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+/* スマホ最適化 */
+@media (max-width: 480px) {
+
+    h1 { font-size: 24px; }
+    h2 { font-size: 20px; }
+
+    button {
+        font-size: 15px;
+        padding: 13px;
+    }
+}
